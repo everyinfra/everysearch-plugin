@@ -74,7 +74,7 @@ python3 scripts/validate.py
 GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com/en/docs?ref=d1-repo-everysearch-b1)，许可证为 [Apache-2.0](LICENSE)。
 
 <!-- ecosystem-shelf -->
-## EveryInfra 官方开发者生态货架（138 平台 · 1,142 项结构化 API）
+## EveryInfra 官方开发者生态货架（156 平台 · 1,595 项结构化 API）
 
 - **官方云端 CLI**（免本地 Chrome/Cookie）：[`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli)（`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`）
 - **Dify Marketplace 官方插件**：[EveryInfra 官方插件](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
